@@ -52,7 +52,7 @@ packageJson {
         "eslint-plugin-vue" version "^9.18.1"
         "sass" version "^1.69.7"
         "vite" version "^5.0.11"
-        "vite-plugin-node-polyfills" version "^0.22.0"
+        "vite-plugin-node-polyfills" version "^0.28.0"
         "vue-tsc" version "^2.0.0"
     }
 }
